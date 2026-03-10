@@ -10,8 +10,12 @@ This repository documents my Software Testing learning journey including manual 
 **Software Testing Basics**
 
 * What is Software Testing
+* SDLC vs STLC
 * Levels of Testing
 * Types of Testing
+* Smoke vs Sanity vs Regression Testing
+* Manual Testing vs Automation Testing
+* Error vs Bug vs Defect vs Failure
 * Examples for each testing type
 
 https://www.notion.so/31e0387c9d9b80aca271fb715d22421d?source=copy_link
@@ -23,10 +27,11 @@ https://www.notion.so/31e0387c9d9b80aca271fb715d22421d?source=copy_link
 * Documents used in Software Testing
 * BRD (Business Requirement Document)
 * SRS (Software Requirement Specification)
+* User Stories
+* Acceptance Criteria
 * Test Plan
 * Test Strategy
 * Test Cases
-* Defect Report
 
 https://www.notion.so/Documents-Used-in-testing-31f0387c9d9b80c082c6d53e52dc1b0f?source=copy_link
 
